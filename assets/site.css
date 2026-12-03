@@ -352,3 +352,16 @@ h1.classic-type{font-size:clamp(2.6rem,5.4vw,4.2rem)}
 .prose.cv ul+p{margin-top:2.2em}
 @media (max-width:900px){.side .vintage figcaption{white-space:normal}}
 @media (max-width:600px){.mast-logo img{height:170px}}
+/* Reviews: tagline one size down and on one line; pull quote first, full review under "See more" */
+.hero-tagline{font-size:clamp(1.15rem,5.2vw,2.9rem);white-space:nowrap}
+.review .pull{margin-bottom:10px}
+.review details.review-more{background:none;border:0;box-shadow:none;border-radius:0;margin:0 0 14px;padding:0}
+.review-more summary{display:inline-block;padding:0;color:var(--gold);font:600 .9rem/1.4 inherit;font-family:inherit;text-decoration:underline;text-underline-offset:3px}
+.review-more summary:after{content:none}
+.review-more summary:hover,.review-more summary:focus-visible{color:#fcf7a1}
+.review-more .less,.review-more[open] .more{display:none}
+.review-more[open] .less{display:inline}
+.review-more[open]{display:flex;flex-direction:column}
+.review-more[open] summary{order:2;align-self:flex-start;margin-top:10px}
+.review-more blockquote{margin:0}
+.review:has(.review-more[open]) .pull{display:none}
